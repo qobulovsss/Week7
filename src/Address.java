@@ -4,7 +4,7 @@ private String city;
 private String state;
 private String zipCode;
 private String country;
-public Address(String streetAddress, String city, String state, String zipCode, String country) {
+public Address(String streetAddress, String city, String state) {
     this.streetAddress = streetAddress;
     this.city = city;
     this.state = state;
